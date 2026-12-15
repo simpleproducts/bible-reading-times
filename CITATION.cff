@@ -1,0 +1,23 @@
+# Citation metadata (https://citation-file-format.github.io).
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below. The CC BY 4.0 licence asks you to credit \"Jireh (getjireh.com)\" and link https://getjireh.com/en/how-long-to-read-the-bible."
+type: dataset
+title: "How long each book of the Bible takes to read"
+abstract: "Words, verses and chapters of every book of the Bible in five public-domain translations (Berean Standard Bible, King James Version, World English Bible, Reina-Valera 1909, Bíblia Livre), with reading times silently (238 words a minute) and out loud (183), from Brysbaert (2019). CSV, UTF-8, one header row; the same file as https://getjireh.com/data/bible-word-counts-2026-11-29.csv."
+authors:
+  - name: "Simple Products"
+    website: "https://simpleproducts.studio"
+version: "2026-11-29"
+date-released: "2026-12-15"
+license: CC-BY-4.0
+url: "https://getjireh.com/en/how-long-to-read-the-bible"
+repository-code: "https://github.com/simpleproducts/bible-reading-times"
+keywords:
+  - "Bible"
+  - "word count"
+  - "reading time"
+  - "Berean Standard Bible"
+  - "King James Version"
+  - "World English Bible"
+  - "Reina-Valera 1909"
+  - "Bíblia Livre"
